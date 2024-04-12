@@ -18,3 +18,4 @@ De inzichten die ik heb gemaakt zijn eigenlijk ook een beetje de dingen die ik h
 - Wacom knoppen?
 - Menu open klappen evt
 - Button voor kopiëren of automatisch kopiëren?
+- Share api?
