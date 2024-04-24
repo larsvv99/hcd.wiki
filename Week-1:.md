@@ -11,6 +11,7 @@ Hoewel ik al een klein prototype had ontwikkeld, bleek deze niet effectief te zi
 
 ## 1e concept
 <img width="1792" alt="Scherm­afbeelding 2024-04-24 om 14 00 24" src="https://github.com/larsvv99/hcd/assets/112852815/54c8daaf-6878-416f-8642-1e1d36352c0f">
+<img width="1792" alt="Scherm­afbeelding 2024-04-24 om 14 01 42" src="https://github.com/larsvv99/hcd/assets/112852815/6fc711d8-0d52-432e-bc81-ffdab4ca0f15">
 
 
 ## Wat neem ik mee?
