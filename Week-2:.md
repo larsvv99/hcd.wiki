@@ -3,7 +3,10 @@ Deze week ben ik bezig geweest met het tweede prototype voor Nicolette. Ik ben a
 
 ## Prototype
 In mijn prototype kan je hoveren over verschillende woorden, wanneer je dit doet zie je gemakkelijk bij welk woord je zit, aangezien de achtergrond achter het woord zwart wordt. Daarbij heb ik ervoor gezorgd dat wanneer je een woord aanklikt dat dit ook zichtbaar is. Nu kan ze kiezen om 1 woord te kopiëren, maar wanneer zij een tweede woord aanklikt wordt alles van het eerste(beginpunt) tot het tweede(eindpunt) geselecteerd. Om te kopiëren moet ze op een button klikken, ik weet alleen nog niet zeker of dat de beste optie is aangezien het ook gelijk gekopieerd kan worden als ze het tweede woord aanklikt. Wanneer ze dus klikt op kopiëren kan ze nogmaals zien wat er in haar clipboard zit. Door een tekstvak in de site.
+
 <img width="1792" alt="Scherm­afbeelding 2024-04-24 om 13 57 33" src="https://github.com/larsvv99/hcd/assets/112852815/d36ff9ff-399e-44d5-a62f-0dbf9f9fba97">
+<img width="1792" alt="Scherm­afbeelding 2024-04-24 om 14 02 12" src="https://github.com/larsvv99/hcd/assets/112852815/8b1f34b7-7770-46c9-8af5-88f0c7df015d">
+
 
 
 ## Inzichten
