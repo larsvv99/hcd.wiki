@@ -9,6 +9,10 @@ We hebben al een eerste prototype voorgelegd aan Nicolette, waardoor we konden z
 
 Hoewel ik al een klein prototype had ontwikkeld, bleek deze niet effectief te zijn omdat het selecteren van tekst hierin niet goed werkte. Dit onderstreept het belang van iteratief ontwerpen en het continu testen en aanpassen van onze oplossingen om ze beter af te stemmen op de behoeften van Nicolette. Deze week zal ik me voornamelijk richten op het ontwikkelen van nieuwe ideeën en het implementeren van de code, met als doel een effectieve oplossing te creëren die Nicolette in staat stelt om comfortabel en efficiënt met haar laptop te werken.
 
+## 1e concept
+<img width="1792" alt="Scherm­afbeelding 2024-04-24 om 14 00 24" src="https://github.com/larsvv99/hcd/assets/112852815/54c8daaf-6878-416f-8642-1e1d36352c0f">
+
+
 ## Wat neem ik mee?
 - Voelt ze helemaal niks, of ziet ze wat ze doet?
 - Stappen uitschrijven die ik allemaal doe bij het kopiëren en het plakken en voorleggen.
